@@ -1,0 +1,38 @@
+#:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
+
+[defaults]
+appearance = "dark"
+wallpaper_sources = ["general-dark"]
+
+[defaults.zed]
+extensions = ["github.com/jmesrje/zed-charmed-icons"]
+icon_theme = "Base Charmed Icons"
+
+[defaults.vscode]
+extensions = ["teabyii.ayu"]
+
+[variants.dark]
+ghostty = { theme = "Ayu" }
+helix = { theme = "ayu_dark" }
+zed = { theme = "Ayu Dark" }
+vscode = { theme = "Ayu Dark" }
+rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/ayu.toml" }
+windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu.json" }
+
+[variants.mirage]
+ghostty = { theme = "Ayu Mirage" }
+helix = { theme = "ayu_mirage" }
+zed = { theme = "Ayu Mirage" }
+vscode = { theme = "Ayu Mirage" }
+rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/Ayu%20Mirage.toml" }
+windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu%20Mirage.json" }
+
+[variants.light]
+appearance = "light"
+wallpaper_sources = ["general-light"]
+ghostty = { theme = "Ayu Light" }
+helix = { theme = "ayu_light" }
+zed = { theme = "Ayu Light", icon_theme = "Light Charmed Icons" }
+vscode = { theme = "Ayu Light" }
+rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/ayu_light.toml" }
+windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu%20Light.json" }

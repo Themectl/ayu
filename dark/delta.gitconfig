@@ -1,0 +1,24 @@
+# Delta theme for themectl — ayu/dark
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+# bat ships no ayu syntax theme; "ansi" inherits the terminal's ayu palette.
+[delta]
+    dark = true
+    syntax-theme = ansi
+
+    minus-style                   = syntax "#322027"
+    minus-emph-style              = syntax "#552f36"
+    plus-style                    = syntax "#273120"
+    plus-emph-style               = syntax "#3f5028"
+
+    line-numbers-minus-style      = "#f07178"
+    line-numbers-plus-style       = "#aad94c"
+    line-numbers-zero-style       = "#5a6378"
+    line-numbers-left-style       = "#5a6378"
+    line-numbers-right-style      = "#5a6378"
+
+    file-style                    = "#bfbdb6"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#e6b450" box ul
+    hunk-header-line-number-style = "#e6b450"
+    commit-decoration-style       = bold box ul "#e6b450"

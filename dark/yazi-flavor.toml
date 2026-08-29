@@ -1,0 +1,175 @@
+# Ayu Dark  (Yazi flavor, compatible with Yazi 26.5.6)
+# bg #0D1017  panel #141821  popup #0F131A  fg #BFBDB6  gray #5A6673
+# red #F07178  orange #FF8F40  yellow #FFB454  green #AAD94C
+# teal #95E6CB  indigo #39BAE6  blue #59C2FF  purple #D2A6FF
+# accent #E6B450  error #D95757
+
+# : Manager ::
+
+[mgr]
+cwd = { fg = "#39BAE6" }
+
+# Hovered
+find_keyword = { fg = "#FFB454", bold = true, italic = true }
+find_position = { fg = "#D2A6FF", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "#5A6673", italic = true }
+
+# Marker
+marker_copied = { fg = "#AAD94C", bg = "#AAD94C" }
+marker_cut = { fg = "#F07178", bg = "#F07178" }
+marker_marked = { fg = "#39BAE6", bg = "#39BAE6" }
+marker_selected = { fg = "#FFB454", bg = "#FFB454" }
+
+# Count
+count_copied = { fg = "#0D1017", bg = "#AAD94C" }
+count_cut = { fg = "#0D1017", bg = "#F07178" }
+count_selected = { fg = "#0D1017", bg = "#FFB454" }
+
+# Border
+border_symbol = "│"
+border_style = { fg = "#5A6378" }
+
+# : Tabs ::
+
+[tabs]
+active = { fg = "#0D1017", bg = "#E6B450", bold = true }
+inactive = { fg = "#BFBDB6", bg = "#141821" }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+# : Mode ::
+
+[mode]
+normal_main = { fg = "#0D1017", bg = "#E6B450", bold = true }
+normal_alt = { fg = "#E6B450", bg = "#141821" }
+
+select_main = { fg = "#0D1017", bg = "#AAD94C", bold = true }
+select_alt = { fg = "#AAD94C", bg = "#141821" }
+
+unset_main = { fg = "#0D1017", bg = "#D2A6FF", bold = true }
+unset_alt = { fg = "#D2A6FF", bg = "#141821" }
+
+# : Status bar ::
+
+[status]
+overall = { fg = "#BFBDB6", bg = "#141821" }
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_type = { fg = "#39BAE6" }
+perm_read = { fg = "#FFB454" }
+perm_write = { fg = "#F07178" }
+perm_exec = { fg = "#AAD94C" }
+perm_sep = { fg = "#5A6378" }
+
+# Progress
+progress_label = { fg = "#BFBDB6", bold = true }
+progress_normal = { fg = "#E6B450", bg = "#141821" }
+progress_error = { fg = "#D95757", bg = "#141821" }
+
+# : Pick ::
+
+[pick]
+border = { fg = "#E6B450" }
+active = { fg = "#D2A6FF", bold = true }
+inactive = { fg = "#BFBDB6" }
+
+# : Input ::
+
+[input]
+border = { fg = "#E6B450" }
+title = { fg = "#BFBDB6" }
+value = { fg = "#BFBDB6" }
+selected = { bg = "#141821" }
+
+# : Completion / cmp ::
+
+[cmp]
+border = { fg = "#E6B450" }
+active = { fg = "#D2A6FF", bold = true }
+inactive = { fg = "#BFBDB6" }
+
+icon_file = ""
+icon_folder = ""
+icon_command = ""
+
+# : Tasks ::
+
+[tasks]
+border = { fg = "#E6B450" }
+title = { fg = "#BFBDB6" }
+hovered = { fg = "#D2A6FF", underline = true }
+
+# : Which ::
+
+[which]
+cols = 3
+mask = { bg = "#0F131A" }
+cand = { fg = "#E6B450" }
+rest = { fg = "#5A6378" }
+desc = { fg = "#BFBDB6" }
+separator = "  "
+separator_style = { fg = "#141821" }
+
+# : Help ::
+
+[help]
+on = { fg = "#E6B450" }
+run = { fg = "#D2A6FF" }
+desc = { fg = "#BFBDB6" }
+hovered = { bg = "#141821", bold = true }
+footer = { fg = "#0D1017", bg = "#BFBDB6" }
+
+# : Notify ::
+
+[notify]
+title_info = { fg = "#AAD94C" }
+title_warn = { fg = "#FFB454" }
+title_error = { fg = "#D95757" }
+
+# : Confirm ::
+
+[confirm]
+border = { fg = "#E6B450" }
+title = { fg = "#E6B450" }
+body = { fg = "#BFBDB6" }
+list = { fg = "#E6B450" }
+btn_yes = { fg = "#0D1017", bg = "#E6B450", bold = true }
+btn_no = { fg = "#BFBDB6" }
+
+# : Spot ::
+
+[spot]
+border = { fg = "#E6B450" }
+title = { fg = "#E6B450" }
+tbl_col = { fg = "#0D1017", bg = "#E6B450" }
+tbl_cell = { fg = "#0D1017", bg = "#59C2FF" }
+
+# : File-specific styles ::
+
+[filetype]
+rules = [
+  # Images
+  { mime = "image/*", fg = "#FFB454" },
+  # Media
+  { mime = "{audio,video}/*", fg = "#AAD94C" },
+  # Archives
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#F07178" },
+  # Documents
+  { mime = "application/{pdf,doc,rtf}", fg = "#59C2FF" },
+  # Empty files
+  { mime = "inode/empty", fg = "#5A6378" },
+  # Executables
+  { url = "*", is = "exec", fg = "#AAD94C" },
+  # Orphan symlinks
+  { url = "*", is = "orphan", fg = "#D95757", crossed = true },
+  # Symlinks
+  { url = "*", is = "link", fg = "#39BAE6" },
+  # Directories
+  { url = "*/", fg = "#59C2FF", bold = true },
+  # Fallback
+  { url = "*", fg = "#BFBDB6" },
+]

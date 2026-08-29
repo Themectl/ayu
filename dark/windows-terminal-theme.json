@@ -1,0 +1,15 @@
+{
+  "name": "Ayu Dark",
+  "tab": {
+    "background": "#0B0E14FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#0F131AFF",
+    "unfocusedBackground": "#080B10FF"
+  },
+  "window": {
+    "applicationTheme": "dark"
+  }
+}
