@@ -3,7 +3,7 @@
 A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
 
 ```bash
-themectl install https://github.com/Themectl-Themes/ayu
+themectl install https://github.com/themectl/ayu
 ```
 
 ## Variants
