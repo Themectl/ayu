@@ -7,6 +7,9 @@ wallpaper_sources = ["general-dark"]
 [defaults.zed]
 source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/themes/ayu/ayu.json"
 
+[defaults.yazi]
+source = "yazi-flavor.toml"
+
 [defaults.vscode]
 extensions = ["teabyii.ayu"]
 
