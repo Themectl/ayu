@@ -5,8 +5,7 @@ appearance = "dark"
 wallpaper_sources = ["general-dark"]
 
 [defaults.zed]
-extensions = ["github.com/jmesrje/zed-charmed-icons"]
-icon_theme = "Base Charmed Icons"
+source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/themes/ayu/ayu.json"
 
 [defaults.vscode]
 extensions = ["teabyii.ayu"]
@@ -78,7 +77,7 @@ appearance = "light"
 wallpaper_sources = ["general-light"]
 ghostty = { theme = "Ayu Light" }
 helix = { theme = "ayu_light" }
-zed = { theme = "Ayu Light", icon_theme = "Light Charmed Icons" }
+zed = { theme = "Ayu Light" }
 vscode = { theme = "Ayu Light" }
 rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/ayu_light.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu%20Light.json" }
