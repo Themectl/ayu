@@ -20,7 +20,6 @@ zed = { theme = "Ayu Dark" }
 vscode = { theme = "Ayu Dark" }
 rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/ayu.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu.json" }
-wallpaper_sources = ["ayu/mirage"]
 
 [variants.dark.palette]
 background = "#0b0e14"
