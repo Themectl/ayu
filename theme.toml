@@ -8,15 +8,10 @@ source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/th
 [yazi]
 source = "yazi-flavor.toml"
 
-[vscode]
-extensions = ["teabyii.ayu"]
-
 [variants.dark]
 ghostty = { theme = "Ayu" }
 helix = { theme = "ayu_dark" }
 zed = { theme = "Ayu Dark" }
-vscode = { theme = "Ayu Dark" }
-rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/ayu.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu.json" }
 
 [variants.dark.palette]
@@ -46,8 +41,6 @@ bright_white = "#ffffff"
 ghostty = { theme = "Ayu Mirage" }
 helix = { theme = "ayu_mirage" }
 zed = { theme = "Ayu Mirage" }
-vscode = { theme = "Ayu Mirage" }
-rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/Ayu%20Mirage.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu%20Mirage.json" }
 
 [variants.mirage.palette]
@@ -78,8 +71,6 @@ appearance = "light"
 ghostty = { theme = "Ayu Light" }
 helix = { theme = "ayu_light" }
 zed = { theme = "Ayu Light" }
-vscode = { theme = "Ayu Light" }
-rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/ayu_light.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Ayu%20Light.json" }
 
 [variants.light.palette]
