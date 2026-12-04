@@ -10,9 +10,9 @@ themectl install https://github.com/themectl/ayu
 
 | variant | appearance |
 | --- | --- |
-| `ayu/dark` | dark |
-| `ayu/mirage` | dark |
-| `ayu/light` | light |
+| `ayu:dark` | dark |
+| `ayu:mirage` | dark |
+| `ayu:light` | light |
 
 ## Integrations
 
