@@ -25,8 +25,5 @@ themectl install https://github.com/themectl/ayu
 
 ## Wallpapers
 
-The light wallpapers come from the
-[Slate Light](https://github.com/demian0311/omarchy-slate-light-theme) Omarchy
-theme by demian0311: `slate-dunefield.png` (CC BY 4.0) and
-`slate-bierstadt.png` (posterised from Albert Bierstadt's *Looking Down
-Yosemite Valley*, public domain).
+The `wallhaven-*` files come from [wallhaven](https://wallhaven.cc); the
+file name holds the ID, see `https://wallhaven.cc/w/<id>`.
